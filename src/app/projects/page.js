@@ -129,7 +129,7 @@ export default function ProjectsPage() {
             </thead>
             <tbody>
               {projects.map((project) => {
-                const has = (type) => project.views.some((v) => v.label.toLowerCase() === type) ? '✅' : (project.missing.includes(type) ? '🔜 planned' : '—');
+ const has = (type) => project.views.some((v) => v.label.toLowerCase() === type) ? '' : (project.missing.includes(type) ? ' planned' : '—');
                 return (
                   <tr key={project.name} className="border-b border-gray-400/30 dark:border-gray-700/40 last:border-0">
                     <td className="py-2 pr-4 font-medium text-gray-900 dark:text-white">{project.name}</td>
